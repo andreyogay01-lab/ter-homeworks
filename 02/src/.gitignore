@@ -10,3 +10,7 @@
 
 # own secret vars store.
 personal.auto.tfvars
+# Service account keys and local tfvars
+key.json
+*.auto.tfvars
+!personal.auto.tfvars
